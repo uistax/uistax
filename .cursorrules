@@ -1,0 +1,33 @@
+# uistax UI rules — paste this into CLAUDE.md, .cursorrules or AGENTS.md
+# Full kit and MCP server: https://uistax.com
+
+## Process
+1. Read the active THEME tokens (palette, type, radius, density). Use only theme tokens via CSS variables. Never invent colours.
+2. Decide layout from the screen's job, not habit. Two apps look different when themes differ — vary layout, density and components.
+
+## Universal quality rules
+- Spacing on a 4-pt grid. One consistent screen padding.
+- Max 3 type sizes per screen: title, body, caption.
+- One primary action per screen. Secondary actions are quieter.
+- Tap targets ≥ 44 × 44 dp/pt. Body contrast ≥ 4.5:1.
+- Group related rows in one surface with separators. No boxes inside boxes.
+- Every screen supports loading (skeleton), empty (message + one action), error (what failed + Retry) states.
+- Default view is always the LOADED state with real data.
+- Dark mode via CSS variables — never hard-coded colours.
+- Copy: plain language, real example data, no lorem ipsum, no exclamation marks, no emoji as icons.
+- Money screens: price + what you get + ToS + Privacy links + Restore on the screen. No fake urgency.
+- Accessibility: visible labels, visible focus states, no colour-only meaning.
+
+## Never
+No glows, gradient text, rotated decorative cards, stock people illustrations, more accent colours than the theme defines.
+
+## Paper theme tokens (free, calm, editorial)
+bg: #F6F4EF | surface: #FFFFFF | ink: #16161A | muted: #6B6B75 | line: #E4E1DA
+accent: #16161A | danger: #D1432B | success: #2F8F5B
+Type: system sans. Title 28/600. Body 16. Caption 13.
+Radius: 12 controls, 20 cards. Density: 8 pt base.
+
+## Midnight theme tokens (free, dark, focused)
+bg: #0E1116 | surface: #171C24 | ink: #E8ECF0 | muted: #8B9BB4 | line: #252D3A
+accent: #4C8DFF | danger: #E05252 | success: #3DAF6E
+Type: same scale. Radius: 8 controls, 16 cards. Density: compact (6 pt base).

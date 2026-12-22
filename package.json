@@ -1,0 +1,45 @@
+{
+  "name": "uistax",
+  "version": "0.1.1",
+  "description": "UI rules, screens and components for AI coding agents. React (web) and Flutter.",
+  "keywords": [
+    "uistax",
+    "ui",
+    "design-system",
+    "claude-code",
+    "cursor",
+    "mcp",
+    "react",
+    "flutter",
+    "mcp-server",
+    "cursor-rules",
+    "claude-md",
+    "ai-coding"
+  ],
+  "homepage": "https://uistax.com",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "uistax": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "registry.json"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "commander": "^12.1.0",
+    "zod": "^3.25.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.uistax/uistax",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uistax/uistax.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uistax/uistax/issues"
+  }
+}

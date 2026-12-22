@@ -61,6 +61,8 @@ Call `registerPwa()` from `src/uistax/pwa/registerPwa.ts` in production builds, 
 
 ## Whole apps
 
-Everything here is free and stays MIT. There is also a paid set of twelve finished apps with all the code, from a photo studio to a workout app. [Try them live](https://uistax.com/#apps).
+Everything here is free and stays MIT. There is also a paid set of twelve finished apps with all the code, made by the same people. [Try them live](https://uistax.com/#apps).
+
+[<img src="docs/apps.webp" width="800" alt="Four of the paid apps: a photo studio, a product launch page, a new homes site and a flipbook studio">](https://uistax.com/#apps)
 
 [uistax.com](https://uistax.com) · [@uistax](https://x.com/uistax) · Issues and rule ideas are welcome.
